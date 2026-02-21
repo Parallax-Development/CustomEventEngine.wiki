@@ -12,7 +12,7 @@ Desde `CustomEventEngine`:
 - `registerScope(id, factory)`
 - `registerChunkStrategy(id, strategy)`
 
-Ver: [API Reference](API-Reference.md)
+Ver: [API Reference](API-Reference)
 
 ## Implementar una Action
 

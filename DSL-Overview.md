@@ -56,7 +56,7 @@ event:
 
 Muchas propiedades aceptan valores dinámicos mediante:
 
-- Reemplazo en texto: `{var}` o `${var}` (ver [Variables](DSL-Variables.md)).
+- Reemplazo en texto: `{var}` o `${var}` (ver [Variables](DSL-Variables)).
 - Expresiones MVEL: `= <expresión>`.
 
 Ejemplo:
@@ -70,4 +70,4 @@ Ejemplo:
   value: "= (kills == null ? 0 : kills) + 1"
 ```
 
-Para el esquema completo: [Referencia DSL](DSL-Reference.md)
+Para el esquema completo: [Referencia DSL](DSL-Reference)

@@ -1,37 +1,37 @@
 # CustomEventEngine
 
-- [Inicio](Home.md)
-- [Instalación](Installation.md)
-- [Quickstart](Quickstart.md)
-- [Comandos](Commands.md)
-- [Configuración](Configuration.md)
+- [Inicio](Home)
+- [Instalación](Installation)
+- [Quickstart](Quickstart)
+- [Comandos](Commands)
+- [Configuración](Configuration)
 
 ## DSL YAML
 
-- [Visión general](DSL-Overview.md)
-- [Referencia completa](DSL-Reference.md)
-- [Triggers](DSL-Triggers.md)
-- [Conditions](DSL-Conditions.md)
-- [Actions](DSL-Actions.md)
-- [Flow (nodos)](DSL-Flow.md)
-- [Variables](DSL-Variables.md)
+- [Visión general](DSL-Overview)
+- [Referencia completa](DSL-Reference)
+- [Triggers](DSL-Triggers)
+- [Conditions](DSL-Conditions)
+- [Actions](DSL-Actions)
+- [Flow (nodos)](DSL-Flow)
+- [Variables](DSL-Variables)
 
 ## Desarrollo
 
-- [Arquitectura](Architecture.md)
-- [Persistencia](Persistence.md)
-- [Extender el motor (API)](Extending.md)
-- [API (paquete `cee-api`)](API-Reference.md)
+- [Arquitectura](Architecture)
+- [Persistencia](Persistence)
+- [Extender el motor (API)](Extending)
+- [API (paquete `cee-api`)](API-Reference)
 
 ## Operación
 
-- [Rendimiento](Performance.md)
-- [Troubleshooting](Troubleshooting.md)
-- [Glosario](Glossary.md)
+- [Rendimiento](Performance)
+- [Troubleshooting](Troubleshooting)
+- [Glosario](Glossary)
 
 ## Recursos
 
-- [Plantillas](Templates.md)
-- [Ejemplos](Examples.md)
-- [Contribuir](Contributing.md)
-- [Changelog](Changelog.md)
+- [Plantillas](Templates)
+- [Ejemplos](Examples)
+- [Contribuir](Contributing)
+- [Changelog](Changelog)

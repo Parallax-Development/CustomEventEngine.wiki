@@ -35,4 +35,4 @@ Acción:
   - PlaceholderAPI está instalada
   - el sender es un jugador
 
-Ver: [Comandos](Commands.md)
+Ver: [Comandos](Commands)

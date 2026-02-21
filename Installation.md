@@ -31,4 +31,4 @@ Los permisos están definidos en `plugin.yml`:
 
 - Paper recomendado (por rendimiento y compatibilidad de API).
 - Java 21.
-- Para entornos grandes, revisa [Rendimiento](Performance.md) y el uso de `purge` en [Comandos](Commands.md).
+- Para entornos grandes, revisa [Rendimiento](Performance) y el uso de `purge` en [Comandos](Commands).

@@ -42,5 +42,5 @@ Puedes iniciarlo en un chunk concreto:
 
 ## Siguiente paso
 
-- Aprende el esquema completo: [Referencia DSL](DSL-Reference.md)
-- Añade variables, condiciones y scopes: [Variables](DSL-Variables.md) · [Conditions](DSL-Conditions.md) · [Scope/Target](DSL-Reference.md#scope-y-target)
+- Aprende el esquema completo: [Referencia DSL](DSL-Reference)
+- Añade variables, condiciones y scopes: [Variables](DSL-Variables) · [Conditions](DSL-Conditions) · [Scope/Target](DSL-Reference#scope-y-target)

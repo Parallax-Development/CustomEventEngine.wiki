@@ -45,4 +45,4 @@ Si `runtime.json` quedó en un estado inválido (crash/edición manual), puedes:
 - Borrar el archivo `runtime.json`.
 - Usar comandos `purge` para limpiar runtimes en ejecución.
 
-Ver: [Comandos](Commands.md)
+Ver: [Comandos](Commands)

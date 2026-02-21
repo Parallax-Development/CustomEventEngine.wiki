@@ -9,7 +9,7 @@ flow:
       message: "&aHola"
 ```
 
-Muchas acciones aceptan texto con placeholders `{var}` / `${var}` y expresiones MVEL con `= ...` (ver [Variables](DSL-Variables.md)).
+Muchas acciones aceptan texto con placeholders `{var}` / `${var}` y expresiones MVEL con `= ...` (ver [Variables](DSL-Variables)).
 
 ## Lista de acciones por defecto
 

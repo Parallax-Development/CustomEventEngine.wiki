@@ -8,12 +8,12 @@ CustomEventEngine (CEE) es un plugin para Paper/Spigot que permite definir y eje
 
 ## Índice rápido
 
-- [Instalación](Installation.md)
-- [Quickstart](Quickstart.md)
-- [Comandos](Commands.md)
-- [Configuración](Configuration.md)
-- DSL: [Visión general](DSL-Overview.md) · [Referencia completa](DSL-Reference.md)
-- Desarrollo: [Arquitectura](Architecture.md) · [Persistencia](Persistence.md) · [Extender (API)](Extending.md)
+- [Instalación](Installation)
+- [Quickstart](Quickstart)
+- [Comandos](Commands)
+- [Configuración](Configuration)
+- DSL: [Visión general](DSL-Overview) · [Referencia completa](DSL-Reference)
+- Desarrollo: [Arquitectura](Architecture) · [Persistencia](Persistence) · [Extender (API)](Extending)
 
 ## Requisitos
 
@@ -62,10 +62,10 @@ flowchart LR
 
 ## Primeros pasos
 
-Sigue [Quickstart](Quickstart.md) para crear tu primer evento y ejecutarlo manualmente.
+Sigue [Quickstart](Quickstart) para crear tu primer evento y ejecutarlo manualmente.
 
 ## Troubleshooting rápido
 
 - Si un evento no inicia y ves “chunk ocupado”: revisa el *scope* y si existe un runtime activo en el chunk.
 - Si un trigger por intervalo no dispara: verifica `scheduler.tick-interval` y si el evento está habilitado por su trigger.
-- Si necesitas limpiar estados: usa los comandos `purge` descritos en [Comandos](Commands.md).
+- Si necesitas limpiar estados: usa los comandos `purge` descritos en [Comandos](Commands).

@@ -29,7 +29,7 @@ Actualmente **no se usa para programar guardados periódicos**.
 - En el estado actual del código, la persistencia se guarda en `onDisable()` (apagado del plugin) y se carga en `onEnable()`.
 - `persistence.enabled` y `persistence.interval-seconds` están presentes en el YAML, pero no modifican el comportamiento en runtime.
 
-Detalles: [Persistencia](Persistence.md)
+Detalles: [Persistencia](Persistence)
 
 ## `expansion.interval-ticks`
 

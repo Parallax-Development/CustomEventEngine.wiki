@@ -36,15 +36,15 @@ Defaults (si no declaras la sección):
 
 ## `event.trigger`
 
-Ver: [Triggers](DSL-Triggers.md)
+Ver: [Triggers](DSL-Triggers)
 
 ## `event.conditions`
 
-Ver: [Conditions](DSL-Conditions.md)
+Ver: [Conditions](DSL-Conditions)
 
 ## `event.flow`
 
-Ver: [Flow (nodos)](DSL-Flow.md)
+Ver: [Flow (nodos)](DSL-Flow)
 
 ## `scope` y `target`
 
@@ -110,4 +110,4 @@ Recomendación: tratarlos como “reservados/experimentales”.
 
 ## `event.variables`
 
-Ver: [Variables](DSL-Variables.md)
+Ver: [Variables](DSL-Variables)

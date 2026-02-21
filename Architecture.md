@@ -45,4 +45,4 @@ El motor expone una API (interfaces) para registrar:
 - scopes
 - chunk strategies
 
-Ver: [Extender el motor (API)](Extending.md)
+Ver: [Extender el motor (API)](Extending)

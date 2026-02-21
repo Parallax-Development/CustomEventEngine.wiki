@@ -35,7 +35,7 @@ Evalúa una expresión MVEL que debe devolver boolean.
   expression: "players_online > 0 && world_time < 12000"
 ```
 
-Variables disponibles: `context.getVariables()` (ver [Variables](DSL-Variables.md)).
+Variables disponibles: `context.getVariables()` (ver [Variables](DSL-Variables)).
 
 ### `world_time`
 
