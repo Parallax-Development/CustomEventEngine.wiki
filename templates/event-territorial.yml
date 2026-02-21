@@ -1,0 +1,54 @@
+event:
+  id: territorial_demo
+
+  trigger:
+    type: interval
+    every: 30s
+
+  scope:
+    type: chunk_radius
+    radius: 1
+
+  expansion:
+    enabled: true
+    max_radius: 3
+    step: 1
+    interval: 20t
+
+  conditions:
+    c1:
+      type: players_online
+      min: 1
+    c2:
+      type: random_chance
+      chance: 25
+
+  variables:
+    phase:
+      type: string
+      scope: local
+      initial: "INIT"
+    counter:
+      type: number
+      scope: local
+      initial: 0
+    global_counter:
+      type: number
+      scope: global
+      initial: 0
+
+  flow:
+    nodes:
+      - action: log
+        message: "[CEE] phase={phase} counter={counter} global={global_counter}"
+
+      - action: set_variable
+        key: counter
+        value: "= counter + 1"
+
+      - action: set_variable
+        key: global_counter
+        value: "= global_counter + 1"
+
+      - action: broadcast
+        message: "&e[CEE] Territorial demo: local={counter} global={global_counter}"

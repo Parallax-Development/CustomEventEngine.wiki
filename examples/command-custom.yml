@@ -1,0 +1,13 @@
+event:
+  id: cmd_demo
+
+  trigger:
+    type: command
+    command: "/cmddemo"
+    permission: "cee.admin"
+    cancel: true
+
+  flow:
+    nodes:
+      - action: send_message
+        message: "&a[CEE] Ejecutaste /cmddemo y disparaste el evento."

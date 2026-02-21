@@ -1,0 +1,17 @@
+event:
+  id: weather_clear
+
+  trigger:
+    type: on_thunder_start
+
+  conditions:
+    c1:
+      type: is_thundering
+
+  flow:
+    nodes:
+      - action: broadcast
+        message: "&e[CEE] Tormenta detectada. Limpiando clima..."
+      - action: clear_weather
+      - action: broadcast
+        message: "&a[CEE] Clima limpiado."

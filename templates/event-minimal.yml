@@ -1,0 +1,17 @@
+event:
+  id: hello
+
+  trigger:
+    type: interval
+    every: 60s
+
+  flow:
+    nodes:
+      - action: broadcast
+        message: "&a[CEE] Hola desde {event_id}!"
+
+  variables:
+    event_id:
+      type: string
+      scope: local
+      initial: "hello"
