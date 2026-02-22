@@ -15,6 +15,7 @@
 - [Actions](DSL-Actions)
 - [Flow (nodos)](DSL-Flow)
 - [Variables](DSL-Variables)
+- [Tasks](DSL-Tasks)
 
 ## Desarrollo
 
