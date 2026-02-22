@@ -17,7 +17,7 @@ event:
     enabled: true
 ```
 
-- `string` si es string
+- `string` si es String
 - `number` si es Number
 - `boolean` si es Boolean
 - `array` si es List

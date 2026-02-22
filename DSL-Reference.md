@@ -8,6 +8,7 @@ event:
   trigger: <trigger>
   conditions: <conditions>
   flow: <flow>
+  tasks: <tasks>
   scope: <scope>
   expansion: <expansion>
   target: <target>
@@ -22,6 +23,7 @@ Defaults (si no declaras la sección):
 - `trigger`: `type: interval` con `every: 60s`.
 - `conditions`: vacío.
 - `flow`: vacío.
+- `tasks`: vacío.
 - `scope`: `type: chunk_radius` con `radius: 0`.
 - `expansion`: deshabilitada.
 - `target`: `random_loaded_chunk`.
@@ -45,6 +47,42 @@ Ver: [Conditions](DSL-Conditions)
 ## `event.flow`
 
 Ver: [Flow (nodos)](DSL-Flow)
+
+## `event.tasks`
+
+Declara tasks reutilizables dentro del evento.
+
+```yaml
+event:
+  tasks:
+    add:
+      params:
+        a: number
+        b: number
+      returns:
+        sum: number
+      flow:
+        nodes:
+          - return:
+              sum: "= a + b"
+```
+
+Invocación desde el flow:
+
+```yaml
+event:
+  flow:
+    nodes:
+      - task:
+          name: "add"
+          with: { a: 2, b: 3 }
+          into: { sum: "result" }
+```
+
+Notas:
+
+- Además de `event.tasks`, CEE carga tasks globales desde `plugins/CustomEventEngine/tasks/*.yml` (sección raíz `tasks:`).
+- Validación: en carga se detectan tasks inexistentes, parámetros desconocidos y faltantes requeridos.
 
 ## `scope` y `target`
 

@@ -124,3 +124,60 @@ Notas:
 
 - También acepta `flows:` en vez de `branches:`.
 - Cada entrada puede ser `{ nodes: [...] }` o directamente una lista `[...]`.
+
+## `task`
+
+Invoca una task (definida en `event.tasks` o en `plugins/CustomEventEngine/tasks/*.yml`).
+
+Forma corta:
+
+```yaml
+- task: "nombre_task"
+```
+
+Forma completa:
+
+```yaml
+- task:
+    name: "add"
+    with:
+      a: 2
+      b: 3
+    into:
+      sum: "result"
+    max_depth: 64
+```
+
+Detalles:
+
+- `with`: mapa de parámetros (se resuelven valores/expresiones en runtime).
+- `into`: mapa `returnName -> variableDestino`.
+- `max_depth`: corta recursión/composición excesiva (default: `64`).
+- `override`: permite redefinir la task solo para esta llamada:
+
+```yaml
+- task:
+    name: "base"
+    with: { x: 1 }
+    into: { out: "value" }
+    override:
+      params: { x: number }
+      returns: { out: number }
+      nodes:
+        - return:
+            out: "= x + 5"
+```
+
+## `return`
+
+Finaliza la ejecución de la task actual y entrega valores de retorno a la llamada (`task.into`).
+
+```yaml
+- return:
+    sum: "= a + b"
+    ok: true
+```
+
+Notas:
+
+- Si una task termina sin `return`, se considera retorno vacío.

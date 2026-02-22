@@ -40,6 +40,19 @@ Permiso: `cee.admin`
 
 Igual que `reload`, pero no envía el mensaje de “recarga completada”.
 
+## `/cee tasks export`
+
+Permiso: `cee.admin`
+
+Exporta un catálogo YAML con:
+
+- Tasks globales (`plugins/CustomEventEngine/tasks/*.yml`)
+- Tasks por evento (`event.tasks`)
+
+Salida:
+
+- `plugins/CustomEventEngine/task-catalog.yml`
+
 ## `/cee event start <evento> [mundo x z]`
 
 Permiso: `cee.admin`
